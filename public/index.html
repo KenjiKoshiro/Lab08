@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bookstore App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>📚 Book Management</h1>
+
+    <!-- ADD BOOK FORM -->
+    <form action="/books/add" method="POST">
+      <input 
+        type="text" 
+        name="bookName" 
+        placeholder="Enter book name..." 
+        required
+      >
+      <button type="submit">Add</button>
+    </form>
+
+    <hr style="margin:20px 0;">
+
+    <!-- SEARCH SECTION -->
+    <div style="display:flex; gap:10px;">
+      <input 
+        type="text" 
+        id="search-input" 
+        placeholder="Search book..."
+      >
+      <button onclick="searchBook()">Search</button>
+      <button onclick="loadBooks()">Show All</button>
+    </div>
+
+    <h2 style="margin-top:25px;">Book List</h2>
+
+    <!-- BOOK LIST -->
+    <div id="book-list"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
